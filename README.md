@@ -1,3 +1,5 @@
+> **Moved to [Home Assistant Voice Stack](https://github.com/taveraluis/home-assistant-voice-stack).** Both Wyoming services now share one Compose project. Use the migration instructions there. This repository is archived for historical reference.
+
 # Wyoming MLX
 
 Run English and Spanish speech recognition for Home Assistant on an Apple Silicon Mac. Docker Compose manages a small Wyoming adapter. MLX-Serve runs natively on the Mac and uses Qwen3-ASR for inference.
